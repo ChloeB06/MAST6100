@@ -1,0 +1,6 @@
+---
+title: "MAST6100 Final Project"
+output: github_document
+date: "2026-12-09"
+---
+
