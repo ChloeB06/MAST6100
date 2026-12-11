@@ -3,4 +3,11 @@ title: "MAST6100 Final Project"
 output: github_document
 date: "2026-12-09"
 ---
+R version 4.5.2
 
+Preparing to input and read the data. Data is in the form of a CSV file so using the library readr.
+```{r}
+library(readr)
+originaldata <- read_csv("data set/streaming_show_hits.csv")
+head(originaldata)
+```
